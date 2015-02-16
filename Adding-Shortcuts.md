@@ -11,8 +11,8 @@ A small dialog box will pop up with two text boxes:
 The shortcut will always be placed in the closest open slot to the top.
 ***
 ###Known Issues
-* Shortcuts to steam games (ex. "steam://run/<gameid>") cannot select properly through the Browse Dialog
+* **_Shortcuts to steam games (ex. "steam://run/<gameid>") cannot select properly through the Browse Dialog_**
     * **WORKAROUND:** Enter the file path of the shortcut manually
 
-* Cannot add shortcut to website through file browse dialog
+* **_Cannot add shortcut to website through file browse dialog_**
     * **WORKAROUND:** Enter the url into the "Path" box manually (See [#3](https://github.com/aopell/RocketLauncher/issues/3) for problems with this)

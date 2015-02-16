@@ -12,4 +12,4 @@ The shortcut will always be placed in the closest open slot to the top.
 ***
 ###Known Issues
 * Shortcuts to steam games (ex. "steam://run/<gameid>") cannot select properly through the Browse Dialog
-    * WORKAROUND: Enter the file path of the shortcut manually
+    * **WORKAROUND:** Enter the file path of the shortcut manually

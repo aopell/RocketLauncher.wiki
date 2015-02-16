@@ -4,11 +4,13 @@
 To add a shortcut, you may either click on any empty slot (Recognizable by the text of <Add a Program>) or click on the Rocket Launcher menu and clicking Add Program.
 
 A small dialog box will pop up with two text boxes:
+
 **Display Name:** The text to display for an item (if left blank, file path will be shown)
+
 **Path:** The path of the program / website to open (must have a value)
 
 The shortcut will always be placed in the closest open slot to the top.
-
+***
 ###Known Issues
-*Shortcuts to steam games (ex. "steam://run/<gameid>") cannot select properly through the Browse Dialog
-    *WORKAROUND: Enter the file path of the shortcut manually
+* Shortcuts to steam games (ex. "steam://run/<gameid>") cannot select properly through the Browse Dialog
+    * WORKAROUND: Enter the file path of the shortcut manually

@@ -1,5 +1,4 @@
-# Adding Shortcuts
-
+***
 ###How to add a shortcut
 To add a shortcut, you may either click on any empty slot (Recognizable by the text of <Add a Program>) or click on the Rocket Launcher menu and clicking Add Program.
 

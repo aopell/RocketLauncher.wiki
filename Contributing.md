@@ -1,5 +1,7 @@
 # Bug, Feature Suggestion, or Feature Enhancement
 
+# Click [here](http://github.com/aopell/RocketLauncher) to view the source code
+
 **To submit a bug, feature suggestion, or feature enhancement, follow the steps below:**
 
 1. Make sure you have a GitHub account (it is free) and are logged in
